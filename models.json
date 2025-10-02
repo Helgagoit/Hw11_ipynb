@@ -1,0 +1,50 @@
+[
+    {
+        "Created_at": "2025-10-01T16:24:28.771899",
+        "Model_version": "v1",
+        "Loss": 0.39677903056144714,
+        "Accuracy": 0.8442400097846985,
+        "Time": "235.0",
+        "Comment": "RNN"
+    },
+    {
+        "Created_at": "2025-10-01T16:36:33.561334",
+        "Model_version": "v1",
+        "Loss": 0.3069174885749817,
+        "Accuracy": 0.8769999742507935,
+        "Time": "676.0",
+        "Comment": "LSTM"
+    },
+    {
+        "Created_at": "2025-10-01T16:47:27.284758",
+        "Model_version": "v1",
+        "Loss": 0.5162054896354675,
+        "Accuracy": 0.7569599747657776,
+        "Time": "613.2",
+        "Comment": "Bidirectional_RNN"
+    },
+    {
+        "Created_at": "2025-10-01T17:02:22.400652",
+        "Model_version": "v1",
+        "Loss": 0.2975431978702545,
+        "Accuracy": 0.878000020980835,
+        "Time": "865.9",
+        "Comment": "Bidirectional_LSTM"
+    },
+    {
+        "Created_at": "2025-10-01T17:09:50.916788",
+        "Model_version": "v1",
+        "Loss": 0.3761647343635559,
+        "Accuracy": 0.8507999777793884,
+        "Time": "370.4",
+        "Comment": "Deep_RNN"
+    },
+    {
+        "Created_at": "2025-10-01T17:31:16.770117",
+        "Model_version": "v1",
+        "Loss": 0.3095551133155823,
+        "Accuracy": 0.8740000128746033,
+        "Time": "1152.1",
+        "Comment": "Deep_LSTM"
+    }
+]
